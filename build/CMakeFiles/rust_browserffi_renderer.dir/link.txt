@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/rust_browserffi_renderer.dir/src/main.mm.o -o rust_browserffi_renderer.app/Contents/MacOS/rust_browserffi_renderer  -framework Cocoa -framework WebKit
